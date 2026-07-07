@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="400.0" prefWidth="600.0" styleClass="login-bg" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="presentation.LoginController">
+    <children>
+        <VBox alignment="CENTER" maxWidth="400.0" prefWidth="400.0" spacing="15.0" styleClass="card">
+            <padding>
+                <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+            </padding>
+            <children>
+                <Label styleClass="title-1" text="Clinique Médicale" />
+                <Label style="-fx-text-fill: #7f8c8d; -fx-padding: 0 0 20 0;" text="Authentification" />
+                
+                <VBox spacing="5.0">
+                    <Label text="Email :" />
+                    <TextField fx:id="emailField" promptText="votre@email.com" />
+                </VBox>
+                
+                <VBox spacing="5.0">
+                    <Label text="Mot de passe :" />
+                    <PasswordField fx:id="passwordField" promptText="••••••••" />
+                </VBox>
+                
+                <Button fx:id="loginButton" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleLogin" styleClass="btn-primary" text="Se Connecter">
+                    <VBox.margin>
+                        <Insets top="15.0" />
+                    </VBox.margin>
+                </Button>
+                
+                <Button mnemonicParsing="false" onAction="#handleOpenCreateAccount" style="-fx-background-color: transparent; -fx-text-fill: #3498db; -fx-cursor: hand;" text="Nouveau médecin ? Créer un compte" underline="true">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+            </children>
+        </VBox>
+    </children>
+</VBox>

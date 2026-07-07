@@ -1,0 +1,122 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background: #f5f6fa;
+    -fx-control-inner-background: #ffffff;
+    -fx-accent: #3498db;
+    -fx-focus-color: #2980b9;
+    -fx-faint-focus-color: transparent;
+    -fx-font-size: 14px;
+}
+
+/* Background général */
+.main-bg {
+    -fx-background-color: #f5f6fa;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #2c3e50;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 2, 0);
+}
+.sidebar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.sidebar-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+    -fx-alignment: center-left;
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+    -fx-border-width: 0 0 0 4;
+    -fx-border-color: transparent;
+}
+.sidebar-btn:hover {
+    -fx-background-color: #34495e;
+    -fx-border-color: #3498db;
+}
+.sidebar-btn-danger {
+    -fx-base: #e74c3c;
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+/* Cards */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+.login-bg {
+    -fx-background-color: linear-gradient(to bottom right, #2c3e50, #3498db);
+}
+
+/* Titles */
+.title-1 {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+.title-2 {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+
+/* Buttons using -fx-base for native JavaFX gradient/hover support */
+.btn-primary {
+    -fx-base: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.btn-success {
+    -fx-base: #2ecc71;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.btn-danger {
+    -fx-base: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.btn-warning {
+    -fx-base: #f39c12;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Text Fields and Combo Box (kept minimal to avoid breaking native skin) */
+.text-field-pro {
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+/* Tables */
+.table-view-pro {
+    -fx-background-color: transparent;
+}
+.table-view-pro .column-header-background {
+    -fx-background-color: #ecf0f1;
+}
+.table-view-pro .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* List View */
+.list-view-pro {
+    -fx-background-color: white;
+    -fx-background-radius: 4;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 4;
+}
+.list-cell {
+    -fx-padding: 8;
+}
+.list-cell:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
